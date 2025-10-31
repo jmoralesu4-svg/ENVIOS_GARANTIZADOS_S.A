@@ -1,0 +1,2 @@
+cliente|peten|12|60|En transito|tarjeta|norte
+cliente1|flores_peten|12|60|en bodega|1|Centro -> Norte
